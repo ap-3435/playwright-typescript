@@ -2,11 +2,6 @@
 
 
 //Callback function
-function showMessgae(message:string){
-console.log(message)
-
-}
-
 
 //Function that takes callback function as an parmeter
 function greet(name:string,callBack:(message:string)=>void){
@@ -15,9 +10,16 @@ callBack("Hello")  //Executing the allback function
 
 }
 
+
+function showMessgae(message:string){
+console.log(message)
+
+}
+
 //Calling the function by passing the callback function
 
 greet("Senthil",showMessgae)
+
 
 
 //Example : 2
